@@ -1,0 +1,425 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f7fbff;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER AND NAVIGATION */
+header {
+    background-color: #063b70;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #8fd3ff;
+}
+
+/* HOME HERO SECTION */
+.hero {
+    min-height: 480px;
+    background:
+        linear-gradient(rgba(0, 35, 75, 0.72),
+                        rgba(0, 35, 75, 0.72)),
+        url("https://loremflickr.com/1600/900/airconditioner,interior?lock=61");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 46px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-size: 25px;
+    color: #9cddff;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* BUTTONS */
+.main-button,
+.card-button {
+    display: inline-block;
+    background-color: #0876c9;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 23px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background 0.3s;
+}
+
+.main-button:hover,
+.card-button:hover {
+    background-color: #064477;
+}
+
+/* GENERAL SECTIONS */
+.section {
+    padding: 55px 8%;
+}
+
+.section-title,
+.welcome h2 {
+    color: #073b70;
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.welcome {
+    text-align: center;
+    max-width: 1050px;
+    margin: auto;
+}
+
+.welcome p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 17px;
+    color: #555;
+}
+
+/* HOME FEATURE */
+.home-feature,
+.about-section {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.feature-image,
+.feature-text,
+.about-image,
+.about-content {
+    flex: 1;
+}
+
+.feature-image img,
+.about-image img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.feature-text h2,
+.about-content h2 {
+    color: #07549b;
+    font-size: 29px;
+    margin-bottom: 15px;
+}
+
+.feature-text p,
+.about-content p {
+    color: #555;
+    margin-bottom: 17px;
+}
+
+/* INFORMATION BOXES */
+.simple-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.info-box,
+.mission-box {
+    background: white;
+    padding: 28px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 40, 90, 0.10);
+}
+
+.info-box h3 {
+    color: #07549b;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.info-box p,
+.mission-box p {
+    color: #555;
+}
+
+.mission-box {
+    max-width: 850px;
+    margin: auto;
+}
+
+/* PAGE HEADINGS */
+.page-heading {
+    text-align: center;
+    padding: 55px 20px 35px;
+    background-color: #eaf5ff;
+}
+
+.page-heading h1 {
+    color: #073b70;
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.page-heading p {
+    color: #555;
+    font-size: 17px;
+}
+
+/* SERVICE AND PRODUCT CARDS */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    padding: 40px 7%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.service-card,
+.product-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 40, 90, 0.12);
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover,
+.product-card:hover {
+    transform: translateY(-6px);
+}
+
+/* PHOTOGRAPHS */
+.service-card img,
+.product-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card-content h2 {
+    color: #07549b;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.card-content p {
+    color: #555;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+/* CALL TO ACTION */
+.call-to-action {
+    background-color: #073b70;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.call-to-action h2 {
+    font-size: 29px;
+    margin-bottom: 12px;
+}
+
+.call-to-action p {
+    margin-bottom: 20px;
+}
+
+/* CONTACT PAGE */
+.contact-section {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 40px;
+    max-width: 1100px;
+    padding: 50px 25px;
+    margin: auto;
+}
+
+.contact-info,
+.contact-form {
+    background: white;
+    padding: 28px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 40, 90, 0.10);
+}
+
+.contact-info h2,
+.contact-form h2 {
+    color: #07549b;
+    margin-bottom: 18px;
+}
+
+.contact-info p {
+    margin-bottom: 14px;
+    color: #555;
+}
+
+.contact-info h3 {
+    color: #07549b;
+    margin: 20px 0 10px;
+}
+
+.contact-info img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+/* CONTACT FORM */
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    margin: 12px 0 6px;
+    color: #333;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd8e5;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #0876c9;
+}
+
+.contact-form button {
+    margin-top: 20px;
+    align-self: flex-start;
+}
+
+/* FOOTER */
+footer {
+    background-color: #042b50;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+footer p {
+    margin: 5px;
+    font-size: 14px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 13px;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero h2 {
+        font-size: 21px;
+    }
+
+    .home-feature,
+    .about-section {
+        flex-direction: column;
+    }
+
+    .simple-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+        padding: 25px 5%;
+    }
+
+    .contact-section {
+        grid-template-columns: 1fr;
+    }
+
+    .page-heading h1 {
+        font-size: 29px;
+    }
+}
